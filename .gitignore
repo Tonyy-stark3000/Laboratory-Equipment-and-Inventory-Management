@@ -1,7 +1,18 @@
+
+# Build artifacts
 build/
 *.o
+*.d
 *.out
 *.exe
+
+# Logs and temporary files
 *.log
+*.tmp
+*.swp
 core
+core.*
+
+# Editor and OS files
 .vscode/
+.DS_Store

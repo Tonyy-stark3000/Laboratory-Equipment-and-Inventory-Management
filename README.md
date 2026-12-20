@@ -154,7 +154,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Tonyy-stark3000/Laboratory-Equipment-and-Inventory-Management
-cd Mini_Project
+cd Laboratory-Equipment-and-Inventory-Management
 ```
 
 ### Build the application
