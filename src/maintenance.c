@@ -1,6 +1,6 @@
 
-#include "/mnt/d/Coding/Mini_Project/include/maintenance.h"
-#include "/mnt/d/Coding/Mini_Project/include/equipment.h"
+#include "include/maintenance.h"
+#include "include/equipment.h"
 
 #include <ctype.h>
 #include <string.h>

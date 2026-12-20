@@ -1,6 +1,6 @@
 
-#include "inventory.h"
-#include "lab.h"
+#include "include/inventory.h"
+#include "include/lab.h"
 
 #include <ctype.h>
 

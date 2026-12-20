@@ -1,4 +1,4 @@
-#include "/mnt/d/Coding/Mini_Project/include/lab.h"
+#include "include/lab.h"
 #include <ctype.h>
 
 /*

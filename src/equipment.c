@@ -1,6 +1,6 @@
 
-#include "/mnt/d/Coding/Mini_Project/include/equipment.h"
-#include "/mnt/d/Coding/Mini_Project/include/lab.h"
+#include "include/equipment.h"
+#include "include/lab.h"
 
 #include <ctype.h>
 
