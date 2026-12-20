@@ -14,11 +14,11 @@ Laboratory Management, Equipment Maintenance and Inventory Management.
 
 | Field | Details |
 |---|---|
-| Student Name | [Enter your name] |
-| Roll Number | [Enter roll number] |
-| Division / Batch | [Enter division and batch] |
-| Repository Name | Mini_Project |
-| GitHub Repository Link | [Enter repository URL] |
+| Student Name | Sujay Sanjay Patil |
+| Roll Number | 38 |
+| Division / Batch | SY ENTC Div B |
+| Repository Name | Laboratory-Equipment-and-Inventory-Management |
+| GitHub Repository Link | https://github.com/Tonyy-stark3000/Laboratory-Equipment-and-Inventory-Management |
 
 ### 1.4 Individual Project Declaration
 
