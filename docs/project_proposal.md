@@ -24,8 +24,6 @@ Laboratory Management, Equipment Maintenance and Inventory Management.
 
 I confirm that this project is my individual work. I understand the design, source code, unit tests, Makefile and documentation included in this repository, and I am prepared to explain or modify any part during evaluation.
 
-Student acknowledgement: [Enter acknowledgement]
-
 ---
 
 ## 2. Engineering Scenario
@@ -82,6 +80,7 @@ The application will use C structures, enumerations, arrays, functions and file 
 | Laboratory In-charge | Overall resource monitoring | Reviews laboratory records, checks low-stock components and generates reports |
 | Department / Lab Administrator | Resource coordination across laboratories | Views equipment and inventory information across registered laboratories |
 
+Note: These are intended user personas, not implemented login roles
 ---
 
 ## 3. Project Scope
@@ -141,10 +140,10 @@ The application will use C structures, enumerations, arrays, functions and file 
 | ID | Functional Requirement | Priority | Verification Method |
 |---|---|---|---|
 | FR-01 | The system shall register a new laboratory with a unique laboratory ID. | High | Test / Demonstration |
-| FR-02 | The system shall display and search registered laboratories. | Medium | Test / Demonstration |
+| FR-02 | The system shall validate and register laboratories with unique identifiers and support internal laboratory lookup. | Medium | Test / Demonstration |
 | FR-03 | The system shall register equipment and associate it with a valid laboratory. | High | Test / Demonstration |
-| FR-04 | The system shall search equipment using its unique equipment ID. | High | Test |
-| FR-05 | The system shall update equipment status. | High | Test / Demonstration |
+| FR-04 | The system shall support internal equipment lookup using globally unique equipment IDs. | High | Test |
+| FR-05 | The system shall synchronise equipment status with maintenance progress through the defined maintenance lifecycle. | High | Test / Demonstration |
 | FR-06 | The system shall record equipment faults against valid equipment records. | High | Test |
 | FR-07 | The system shall maintain maintenance records and update their status. | High | Test / Demonstration |
 | FR-08 | The system shall register electronic components for individual laboratories. | High | Test |
@@ -153,7 +152,7 @@ The application will use C structures, enumerations, arrays, functions and file 
 | FR-11 | The system shall record component returns and update available quantities. | High | Test |
 | FR-12 | The system shall identify components at or below their minimum stock levels. | Medium | Test |
 | FR-13 | The system shall generate equipment and maintenance summaries. | Medium | Demonstration |
-| FR-14 | The system shall generate laboratory-wise inventory and low-stock reports. | Medium | Demonstration |
+| FR-14 | The system shall synchronise equipment status with maintenance progress through the defined maintenance lifecycle. | Medium | Demonstration |
 | FR-15 | The system shall store and retrieve application records using files. | High | Test / Demonstration |
 
 ### 4.2 Non-Functional Requirements

@@ -1,1 +1,0 @@
-R001|01|1k Resistor|Resistor|1k|40|10
