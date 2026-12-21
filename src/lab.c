@@ -1,4 +1,4 @@
-#include "include/lab.h"
+#include "lab.h"
 #include <ctype.h>
 
 /*

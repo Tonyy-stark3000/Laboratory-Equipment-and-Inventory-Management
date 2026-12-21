@@ -1,12 +1,12 @@
 
-#include "include/common.h"
-#include "include/lab.h"
-#include "include/equipment.h"
-#include "include/maintenance.h"
-#include "include/inventory.h"
-#include "include/transaction.h"
-#include "include/reports.h"
-#include "include/storage.h"
+#include "common.h"
+#include "lab.h"
+#include "equipment.h"
+#include "maintenance.h"
+#include "inventory.h"
+#include "transaction.h"
+#include "reports.h"
+#include "storage.h"
 
 #include <ctype.h>
 #include <limits.h>

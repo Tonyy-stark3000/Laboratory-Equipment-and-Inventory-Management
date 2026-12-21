@@ -1,6 +1,6 @@
 
-#include "include/maintenance.h"
-#include "include/equipment.h"
+#include "maintenance.h"
+#include "equipment.h"
 
 #include <ctype.h>
 #include <string.h>

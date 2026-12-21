@@ -1,6 +1,6 @@
 
-#include "include/transaction.h"
-#include "include/inventory.h"
+#include "transaction.h"
+#include "inventory.h"
 
 #include <ctype.h>
 #include <limits.h>

@@ -1,6 +1,6 @@
 
-#include "include/equipment.h"
-#include "include/lab.h"
+#include "equipment.h"
+#include "lab.h"
 
 #include <ctype.h>
 
